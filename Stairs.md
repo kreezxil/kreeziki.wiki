@@ -9,7 +9,7 @@ pastebin get 81J0zk95 stairs
 # Usage
 Stairs <up|down> <height>
 # Code
-```
+```lua
 --[[
 7/1/2014 Created Stairs
 Logic borrowed from http://turtlescripts.com/project/gjdh4w-Staircases
