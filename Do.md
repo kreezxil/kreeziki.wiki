@@ -8,7 +8,7 @@ Simply string together all of the programs on your turtle or computer with their
 1. pastebin get pGCqPnfW do
 1. give command `Do <<command>[args];[<command>[args];...]>`
 # Code
-```
+```lua
 --[[
 Created by Kreezxil
 On 8/28/2013
