@@ -6,7 +6,7 @@ Make your turtle place an item from one of its slot in front of, above or below 
 # Installation
 pastebin get g1ET6kDD place
 # Code
-```
+```lua
 --[[
 ======================= A KreezCo Production =============================
 ==  Written by: Kreezxil                                                ==
