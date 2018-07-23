@@ -22,7 +22,7 @@ both are the same command
 1. pastebin get cMfB876K dig
 1. `dig [<d>irection] [distance]`
 # Code
-```
+```lua
 --[[
 ======================= A KreezCo Production =============================
 ==  Written by: Kreezxil                                                ==
