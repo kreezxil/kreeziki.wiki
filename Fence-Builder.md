@@ -15,7 +15,7 @@ Example:
 1. pastebin get aTH46EFv fencebuilder
 1. `FenceBuilder <length> <width> <build|remove>`
 # Code
-```
+```lua
 --[[
 Source: http://adf.ly/mQGKM
 Authors: Lyqyd, Zaflis, Kreezxil
