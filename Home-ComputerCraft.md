@@ -1,1 +1,0 @@
-I've created some [Turtlescripts] and [ComputerCraft scripts]. Feel free to use them how you like and if you have changes submit a contribution. Feel free to add your own Scripts too.
