@@ -10,7 +10,7 @@ Where `[direction]` is one of: front, up, down or f, u, d or nothing at all and 
 1. pastebin get Cdc9zjs6 suck
 1. `suck [direction] [times]`
 # Code
-```
+```lua
 -- this program really sucks!
 
 -- it sucks in front, below and ontop of the turtle.
