@@ -8,7 +8,7 @@ Usage: `chat <chatbox side> <lines of history to keep>`
 Peripherals++ or Peripheals++ on Curse
 
 # Installation
-1. pastebin get w1RtfqFd market
+1. pastebin get yQzAq3Ed chat
 1. `chat <chatbox side> <lines of history to keep>`
 # Code
 ```lua
