@@ -7,7 +7,7 @@ Platform with no arguments will give you the program help. The torch_interval ar
 # Installation
 pastebin get wsVknbkn platform
 # Code
-```
+```lua
 --[[
 Credit to Zach Dyer for the original program that I based this on
 'Easy Platform Builder'.
