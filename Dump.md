@@ -13,7 +13,7 @@ pastebin get AyPGRaKz dump
 dump <direction> <slot|all>
 
 # Code
-```
+```lua
 --[[
 ======================= A KreezCo Production =============================
 ==  Written by: Kreezxil                                                ==
