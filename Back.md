@@ -10,7 +10,7 @@ usage: `b [x]`
 1. pastebin get CEuzpJii back
 1. `b [x]`
 # Code
-```
+```lua
 -- inspired by MIZE
 -- allows a turtle to be told to go back once or a number of times
 -- usage:
