@@ -19,7 +19,7 @@ Keep in mind that if you are telling your turtle to travel through several chunk
 1. Place fuel in any or all of the 16 slots
 1. enter `goto <x> <y> <z> [r]`
 # Code
-```
+```lua
 h = vector.new(gps.locate(5)) or vector.new(0,0,0)
 a = {...}
 k=tonumber
