@@ -1,6 +1,6 @@
 ```lua
 -- By Plazter
--- https://pastebin.com/uN6biBuk
+-- https://pastebin.com/Sb8VwgwU
 
 local block = 1
 local quarry = 13
