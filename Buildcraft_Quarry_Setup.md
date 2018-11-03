@@ -27,6 +27,12 @@ function height()
 end
 end
 
+function waitForEnter()
+			while true do
+				local event, key = os.pullEvent("key")
+				if key == keys.enter then
+			return
+end
 
 function checkFuel()
 	term.clear()
@@ -36,10 +42,7 @@ function checkFuel()
  
 	if turtle.getFuelLevel() >= 500 then
 		print("Im fine on fuel thanks.. press enter to continue.")
-			while true do
-				local event, key = os.pullEvent("key")
-				if key == keys.enter then
-			return
+waitForEnter()
     elseif turtle.getFuelLevel() < 500 then
      print("Please give me fuel master!")
       if key == keys.enter then
@@ -151,7 +154,8 @@ end
 		print("Chest: 14")
 		print("Landmarks: 15")
 		print("Tesseract: 16")
-		sleep(10)
+print("Press enter when ready")
+waitForEnter()
 	end
 -- [Main program] --      
 
