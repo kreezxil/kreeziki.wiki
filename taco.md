@@ -1,6 +1,7 @@
 ```lua
 -- Program by da404lewzer
 -- extracted from wayback machine
+-- src: https://pastebin.com/rQBSrX38
 -- usage:
 --  taco
 --  taco filename
