@@ -1,6 +1,8 @@
 ```lua
--- By Plazter
--- https://pastebin.com/Sb8VwgwU
+-- By Plazter modified by Kreezxil
+-- Original: https://pastebin.com/Sb8VwgwU
+-- By Kreezxil: https://pastebin.com/KMmf89b5
+-- - I added a waitForEnter() function, instead of using the stupid sleep()
 
 local block = 1
 local quarry = 13
